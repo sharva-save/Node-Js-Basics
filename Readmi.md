@@ -17,3 +17,8 @@ discount
 bgcolor
 panelcolor
 textcolor
+
+
+
+
+there is change in the readmi file 
